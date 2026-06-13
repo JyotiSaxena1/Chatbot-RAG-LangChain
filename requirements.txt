@@ -1,0 +1,31 @@
+# ─────────────────────────────────────────────
+#  RAG Chatbot — Python dependencies
+#  Install with:  pip install -r requirements.txt
+# ─────────────────────────────────────────────
+
+# LangChain core + community integrations
+langchain==0.2.16
+langchain-community==0.2.16
+langchain-google-genai==1.0.10
+
+# PDF loading
+pypdf==4.3.1
+
+# Vector store
+faiss-cpu==1.8.0
+
+# Local embeddings (runs entirely offline)
+sentence-transformers==3.1.1
+
+# Google Gemini SDK
+google-generativeai==0.7.2
+
+# Streamlit UI
+streamlit==1.38.0
+# streamlit==1.29.0
+
+# Environment variable management
+python-dotenv==1.0.1
+
+# Utilities
+tiktoken==0.7.0
